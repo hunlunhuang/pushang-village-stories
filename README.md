@@ -1,6 +1,6 @@
 # 埔上村物语
 
-## [点这里，回埔上村玩](https://hunlunhuang.github.io/pushang-village-stories/)
+## [点这里，回埔上村玩](https://hunlunhuang.github.io/pushang-village-stories/?v=6)
 
 手机和电脑都能玩，免下载、免注册。看到村口牌坊和「开始游戏」就进对了。
 
@@ -217,6 +217,6 @@
 - **走不动、找不到路**　先退出活动、停车或上岸，再点 **设置 → 卡住了 · 回牌坊**。想马上到某处，用 **村庄地图 → 地名 → 快速前往**。
 - **到河边没看到钓鱼按钮**　先下车、停止带路，往水边走几步，避开桥栏。实在找不到，就点 **菜单 → 去钓鱼**。
 - **微信里打不开**　点微信右上角的「…」，选择在浏览器打开，或复制下面的游戏链接到手机自带浏览器。
-- **找不到新人物**　刷新网页，再点 **选择人物**。不用清除浏览器数据。
+- **找不到新人物**　先保存进度，在原来的浏览器里[重新打开六人版](https://hunlunhuang.github.io/pushang-village-stories/?v=6)，点 **选择人物**。手机竖屏时第二排有老舅、秋琴姐和利青兄。不要清除浏览器数据，以免丢失存档。
 
-[回到游戏，去村里走走](https://hunlunhuang.github.io/pushang-village-stories/) · [回到目录](#玩法目录)
+[回到游戏，去村里走走](https://hunlunhuang.github.io/pushang-village-stories/?v=6) · [回到目录](#玩法目录)
